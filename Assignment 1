@@ -1,0 +1,56 @@
+Example (2D Array):
+
+#include <stdio.h>
+int main() {
+    int matrix[2][3] = {{1,2,3}, {4,5,6}};
+    for(int i = 0; i < 2; i++) {
+        for(int j = 0; j < 3; j++) {
+            printf("%d ", matrix[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+
+---
+
+⚙️ 5. Explain the types of Operators in code.
+
+Types of Operators in C:
+
+1. Arithmetic Operators → +, -, *, /, %
+
+
+2. Relational Operators → ==, !=, <, >, <=, >=
+
+
+3. Logical Operators → &&, ||, !
+
+
+4. Assignment Operators → =, +=, -=, *=, /=
+
+
+5. Increment/Decrement Operators → ++, --
+
+
+6. Conditional (Ternary) Operator → ? :
+
+
+7. Bitwise Operators → &, |, ^, <<, >>
+
+
+
+Example:
+
+#include <stdio.h>
+int main() {
+    int a = 10, b = 5;
+    printf("Addition: %d\n", a + b);         // Arithmetic
+    printf("Is a > b? %d\n", a > b);         // Relational
+    printf("Logical AND: %d\n", (a > 0 && b > 0));  // Logical
+    a += 2;                                  // Assignment
+    printf("After += : %d\n", a);
+    printf("Ternary: %s\n", (a > b) ? "a is greater" : "b is greater");
+    return 0;
+}
